@@ -1,14 +1,1 @@
-APHRODITE SKIN CLINIC — REVISED GALLERY AND CERTIFICATES
-
-OPEN: Extract the whole ZIP, then open index.html.
-The HTML also includes photos and PDF certificates embedded, so it can open separately.
-
-Changes:
-- Removed duplicate photos within Gallery.
-- Removed gallery entries for price list, location/address, exterior and Olga's portrait/HIFU publicity portrait.
-- The portrait remains on About; exterior remains on Home/Contact.
-- Certificates on About open actual embedded PDF files using browser-safe local blob links.
-- Original PDF files are also saved under certificates/.
-- Prices and Treatments left intact.
-
-NOTE: In-browser PDF viewing depends on browser PDF support. Chrome and Edge support PDFs natively.
+Extract the ZIP and open index.html in Chrome or Edge. All photos and certificates are embedded. For GitHub Pages upload index.html to the existing repository root. Before public launch confirm client image permissions, consultation wording and booking/contact links. Reviews saved locally are not shared across devices on GitHub Pages.
